@@ -1,0 +1,99 @@
+=========== MOVIE TICKET BOOKING SIMULATOR ===========
+ 1. Display seating arrangement
+ 2. Book tickets
+ 3. Cancel booking
+ 4. View all bookings
+ 5. Search booking by booking ID
+ 6. Display available and occupied seats
+ 7. Exit
+======================================================
+Enter your choice (1-7): 2
+How many tickets (1-4)? 2
+
+========== Space Odyssey | 6:30 PM ==========
+
+            ####  SCREEN  ####
+
+       1    2    3    4    5    6  
+  A   [ ]  [ ]  [ ]  [ ]  [ ]  [ ]   Rs.250
+  B   [ ]  [ ]  [ ]  [ ]  [ ]  [ ]   Rs.250
+  C   [ ]  [ ]  [ ]  [ ]  [ ]  [ ]   Rs.200
+  D   [ ]  [ ]  [ ]  [ ]  [ ]  [ ]   Rs.200
+  E   [ ]  [ ]  [ ]  [ ]  [ ]  [ ]   Rs.150
+
+[ ] = Available    [X] = Occupied
+Price per seat: Rows A-B Rs.250 | Rows C-D Rs.200 | Row E Rs.150
+Ticket 1 of 2 - enter seat (e.g. B3) or 0 to stop: B3
+Booked seat B3 | Booking ID 1001 | Rs.250
+Ticket 2 of 2 - enter seat (e.g. B3) or 0 to stop: B4
+Booked seat B4 | Booking ID 1002 | Rs.250
+
+Tickets booked: 2 | Total price: Rs.500
+
+Enter your choice (1-7): 2
+How many tickets (1-4)? 1
+
+  ... seating plan displayed ...
+Ticket 1 of 1 - enter seat (e.g. B3) or 0 to stop: B3
+Seat B3 is already booked. Choose another seat.
+Ticket 1 of 1 - enter seat (e.g. B3) or 0 to stop: F9
+Invalid seat. Use row A-E and seat number 1-6 (e.g. B3).
+Ticket 1 of 1 - enter seat (e.g. B3) or 0 to stop: E6
+Booked seat E6 | Booking ID 1003 | Rs.150
+
+Tickets booked: 1 | Total price: Rs.150
+
+Enter your choice (1-7): 6
+
+Available seats (27): A1 A2 A3 A4 A5 A6 B1 B2 B5 B6 C1 C2 C3 C4 C5 C6 D1 D2 D3 D4 D5 D6 E1 E2 E3 E4 E5 
+Occupied seats (3): B3 B4 E6 
+
+Enter your choice (1-7): 4
+
+BookingID  Seat   Price
+------------------------------
+1001       B3     Rs.250
+1002       B4     Rs.250
+1003       E6     Rs.150
+------------------------------
+Total bookings: 3 | Total amount: Rs.650
+
+Enter your choice (1-7): 5
+Enter booking ID to search: 1001
+Booking found:
+  Booking ID : 1001
+  Movie      : Space Odyssey (6:30 PM)
+  Seat       : B3
+  Price      : Rs.250
+
+Enter your choice (1-7): 5
+Enter booking ID to search: 5000
+No booking found with ID 5000.
+
+Enter your choice (1-7): 3
+Enter seat to cancel (e.g. B3): B4
+Booking to be cancelled:
+  Booking ID : 1002
+  Movie      : Space Odyssey (6:30 PM)
+  Seat       : B4
+  Price      : Rs.250
+Confirm cancellation (y/n)? y
+Booking 1002 cancelled. Refund amount: Rs.250
+
+Enter your choice (1-7): 3
+Enter seat to cancel (e.g. B3): D2
+Seat D2 is not booked. Nothing to cancel.
+
+Enter your choice (1-7): 6
+
+Available seats (28): A1 A2 A3 A4 A5 A6 B1 B2 B4 B5 B6 C1 C2 C3 C4 C5 C6 D1 D2 D3 D4 D5 D6 E1 E2 E3 E4 E5 
+Occupied seats (2): B3 E6 
+
+Enter your choice (1-7): 2
+How many tickets (1-4)? 1
+
+  ... seating plan displayed ...
+Ticket 1 of 1 - enter seat (e.g. B3) or 0 to stop: b4
+Booked seat B4 | Booking ID 1004 | Rs.250
+
+Tickets booked: 1 | Total price: Rs.250

@@ -1,0 +1,13 @@
+# Compiled files
+*.exe
+*.o
+*.out
+a.out
+movie_ticket_booking
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

@@ -46,4 +46,7 @@ On Windows the program is run as `movie_ticket_booking.exe`.
 
 ## Team
 
-- Add team member names here
+1.Joe Infant Bastin R
+2.Hitesh H
+3.Dheeraj.G
+4.Aaran Nadaf
